@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueueSender", "QueueSender\QueueSender.csproj", "{B9E20F7A-5288-4DE8-9B02-1EEF6BE18CB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueueReceiver", "QueueReceiver\QueueReceiver.csproj", "{9AE0047A-9B99-4CD8-B334-6EC6004D5C06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9E20F7A-5288-4DE8-9B02-1EEF6BE18CB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9E20F7A-5288-4DE8-9B02-1EEF6BE18CB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9E20F7A-5288-4DE8-9B02-1EEF6BE18CB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9E20F7A-5288-4DE8-9B02-1EEF6BE18CB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9AE0047A-9B99-4CD8-B334-6EC6004D5C06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AE0047A-9B99-4CD8-B334-6EC6004D5C06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AE0047A-9B99-4CD8-B334-6EC6004D5C06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AE0047A-9B99-4CD8-B334-6EC6004D5C06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {070EC654-AEA2-4125-A9B6-DA54323DAF81}
+	EndGlobalSection
+EndGlobal
